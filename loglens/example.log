@@ -1,0 +1,6 @@
+2026-12-31 22:00:01 INFO service started
+2026-12-31 22:00:02 WARNING disk space low
+2026-12-31T22:00:03 ERROR user 123 failed
+2026-12-31T22:00:04 ERROR user 456 failed
+2026-12-31 22:00:05 INFO request completed
+not a structured log
