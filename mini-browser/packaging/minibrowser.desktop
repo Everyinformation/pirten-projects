@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=MiniBrowser
+Comment=Minimalist offline-first web browser shell
+Exec=MiniBrowser %U
+Icon=minibrowser
+Terminal=false
+Categories=Network;WebBrowser;
+MimeType=x-scheme-handler/http;x-scheme-handler/https;text/html;

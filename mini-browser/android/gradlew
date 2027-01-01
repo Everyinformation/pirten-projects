@@ -1,0 +1,4 @@
+#!/usr/bin/env sh
+set -eu
+command -v gradle >/dev/null 2>&1 || { echo 'Gradle is required. Install Gradle or provide a wrapper.' >&2; exit 127; }
+exec gradle "$@"
