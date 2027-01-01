@@ -1,0 +1,7 @@
+name: task_lantern
+display_name: Task Lantern
+version: 1.0.0
+description: Shared chat tasks, due reminders, and local JSON backup for AstrBot
+author: Original Task Lantern contributors
+repo: local
+entry: main.py

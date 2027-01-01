@@ -1,0 +1,51 @@
+{
+  "database_path": {
+    "type": "string",
+    "description": "SQLite database path",
+    "default": "data/task_lantern.sqlite3"
+  },
+  "backup_dir": {
+    "type": "string",
+    "description": "Directory for validated export backups",
+    "default": "data/backups"
+  },
+  "default_locale": {
+    "type": "string",
+    "description": "Default locale for new workspaces",
+    "default": "en",
+    "enum": ["en", "zh"]
+  },
+  "default_timezone": {
+    "type": "string",
+    "description": "Default IANA timezone for new workspaces",
+    "default": "UTC"
+  },
+  "command_prefix": {
+    "type": "string",
+    "description": "Text prefix for commands",
+    "default": "/task"
+  },
+  "allow_member_delete": {
+    "type": "boolean",
+    "description": "Allow non-admin members to delete tasks they created",
+    "default": false
+  },
+  "rate_limit_count": {
+    "type": "integer",
+    "description": "Commands allowed per actor during the window",
+    "default": 20,
+    "minimum": 1
+  },
+  "rate_limit_window_seconds": {
+    "type": "number",
+    "description": "Rate-limit window duration",
+    "default": 60,
+    "minimum": 1
+  },
+  "poll_interval_seconds": {
+    "type": "integer",
+    "description": "Suggested due-task polling interval",
+    "default": 30,
+    "minimum": 5
+  }
+}
