@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#061426">
+    <title>Fluid Ripple Studio</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <canvas id="ripple-canvas" tabindex="0" role="img" aria-label="Interactive fluid ripple surface. Drag across the surface to create ripples."></canvas>
+      <section class="control-panel" aria-label="Ripple controls">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">Wave laboratory</p>
+            <h1>Fluid Ripple</h1>
+          </div>
+          <span class="live-dot" aria-hidden="true"></span>
+        </div>
+        <p class="instruction">Drag, tap, or use a stylus on the surface.</p>
+        <div class="control-group">
+          <label for="viscosity">Viscosity <output id="viscosity-value" for="viscosity">0.018</output></label>
+          <input id="viscosity" type="range" min="0" max="0.12" step="0.001" value="0.018">
+        </div>
+        <div class="control-group">
+          <label for="strength">Wave strength <output id="strength-value" for="strength">1.6</output></label>
+          <input id="strength" type="range" min="0.2" max="4" step="0.1" value="1.6">
+        </div>
+        <div class="control-group">
+          <label for="colormap">Colormap</label>
+          <select id="colormap">
+            <option value="ocean">Ocean</option>
+            <option value="sunset">Sunset</option>
+            <option value="neon">Neon</option>
+            <option value="aurora">Aurora</option>
+            <option value="ember">Ember</option>
+          </select>
+        </div>
+        <div class="button-row" aria-label="Presets">
+          <button type="button" data-preset="gentle">Gentle</button>
+          <button type="button" data-preset="pulse">Pulse</button>
+          <button type="button" data-preset="storm">Storm</button>
+        </div>
+        <div class="button-row utility-row">
+          <button id="clear-surface" class="primary-button" type="button">Clear surface</button>
+          <button id="pause-surface" type="button" aria-pressed="false">Pause</button>
+        </div>
+        <div class="stats" aria-live="polite">
+          <span>FPS <strong id="fps">--</strong></span>
+          <span>Grid <strong id="grid-size">--</strong></span>
+          <span id="surface-status">Ready</span>
+        </div>
+        <p class="shortcut-help"><kbd>C</kbd> clear <kbd>P</kbd> pause <kbd>1–5</kbd> colormap <kbd>R</kbd> reset</p>
+      </section>
+    </main>
+    <script type="module" src="src/app.js"></script>
+  </body>
+</html>

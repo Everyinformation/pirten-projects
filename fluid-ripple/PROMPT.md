@@ -1,0 +1,4 @@
+# Optimized prompt (pre-run)
+Build a large, pure self-written interactive fluid ripple simulator, single-page, no third-party code/assets.
+Requirements: fullscreen canvas; mouse+touch drag creates expanding decaying ripples; controls for viscosity (damping), wave strength, colormap (at least 4), clear surface; smooth continuous interaction (requestAnimationFrame, typed arrays / WebGL or optimized 2D height-field, devicePixelRatio handling, resize, pause when hidden); presets, FPS/stats, keyboard shortcuts, accessibility labels, mobile layout; deterministic core logic separated for Node tests (wave step, damping, colormap, injection, clear); README with usage/architecture; tests must pass.
+Process: work in stages, verify each stage with real commands, then AUDIT 1-3 (correctness/perf/edge cases) fixing real issues. Report files/tests.
