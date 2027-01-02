@@ -1,0 +1,7 @@
+input.wav
+final-mv.mp4
+video.mp4
+preview.mp4
+preview_frames/
+__pycache__/
+*.pyc
