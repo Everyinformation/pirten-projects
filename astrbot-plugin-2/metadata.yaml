@@ -1,0 +1,9 @@
+name: group-pulse
+display_name: Group Pulse
+description: Group-chat polls, voting, recurring decisions, and reminders.
+version: 1.0.0
+author: self-written
+entrypoint: main.py
+python_requires: ">=3.10"
+license: MIT
+

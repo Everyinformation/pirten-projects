@@ -1,0 +1,22 @@
+{
+  "type": "object",
+  "properties": {
+    "data_dir": {
+      "type": "string",
+      "default": "data",
+      "description": "Directory for the SQLite database"
+    },
+    "language": {
+      "type": "string",
+      "enum": ["en", "zh"],
+      "default": "en"
+    },
+    "rate_limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100,
+      "default": 10
+    }
+  }
+}
+
